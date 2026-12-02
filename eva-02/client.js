@@ -4106,16 +4106,21 @@ html.eva02-reduced .eva02-banner { animation: none; opacity: 1; transform: none;
           let applied = null;
           const tag = () => {
             const whale = document.querySelector('[data-home-whale]');
+            if (!whale) {
+              // Left the new-chat page (dialog opened): strip the background so the
+              // conversation view keeps its original look.
+              if (applied && applied.isConnected) applied.style.background = '';
+              applied = null;
+              return;
+            }
             // The whale's immediate parent is `display:contents` (no box — backgrounds
             // are unpaintable there). Climb to the nearest ancestor with a real box.
-            let layer = whale ? whale.parentElement : null;
+            let layer = whale.parentElement;
             while (layer && layer.getClientRects().length === 0) layer = layer.parentElement;
             if (layer && applied !== layer) {
-              layer.style.background = 'url("' + ASUKA_POSTER_URI + '") center top / cover no-repeat';
+              layer.style.background = 'url("' + ASUKA_POSTER_URI + '") center / contain no-repeat';
               applied = layer;
               console.info('[eva02] home poster applied to', layer.className || layer.tagName);
-            } else if (!layer && applied && !applied.isConnected) {
-              applied = null;
             }
           };
           const id = setInterval(tag, 800);
