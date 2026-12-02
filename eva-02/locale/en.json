@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "EVA-02 Asuka theme",
+    "description": "Full NERV command-room skin with an almanac-driven MAGI consult panel: daily ganzhi almanac (suit/avoid items, lucky hours, fortune score), keyword category detection with per-sage personality bias, hour weighting and scored deliberation whose verdict shifts with date and time. Plus clickable A.T. FIELD deploy, ambient hexagonal lattice, laptop-battery-linked internal-power HUD with activity-limit alerts, LCL liquid layer and density pulses, rare Pattern-Blue alerts, boot cinematic, and the mascot replaced by an original Asuka emblem everywhere. Links bugs to an \"Apostle detected\" alert: failing tests, build errors or crashes in command output raise Pattern Blue; the agent can also call the nerv_report tool, and a fix shows \"Apostle eliminated\".",
+    "detail": "docs/DETAIL.md"
+  }
+}

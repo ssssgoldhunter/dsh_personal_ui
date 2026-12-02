@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+  <rect width="640" height="360" fill="#0b080a"/>
+  <rect x="0" y="0" width="640" height="3" fill="#d8262e"/>
+  <rect x="0" y="3" width="640" height="6" fill="#f06a22" opacity="0.25"/>
+  <!-- ambient lattice hint -->
+  <g fill="none" stroke="#f06a22" stroke-opacity="0.08">
+    <path d="M40 30 70 47v34L40 98 10 81V47z"/><path d="M120 30 150 47v34l-30 17-30-17V47z"/>
+    <path d="M200 30 230 47v34l-30 17-30-17V47z"/><path d="M280 30 310 47v34l-30 17-30-17V47z"/>
+    <path d="M360 30 390 47v34l-30 17-30-17V47z"/><path d="M440 30 470 47v34l-30 17-30-17V47z"/>
+    <path d="M520 30 550 47v34l-30 17-30-17V47z"/><path d="M600 30 630 47v34l-30 17-30-17V47z"/>
+  </g>
+  <!-- sidebar -->
+  <rect x="0" y="3" width="150" height="357" fill="#110a0c"/>
+  <rect x="10" y="24" width="130" height="24" rx="6" fill="#381a1c"/>
+  <rect x="10" y="24" width="3" height="24" fill="#d8262e"/>
+  <rect x="22" y="32" width="90" height="7" rx="3.5" fill="#d6c0ba"/>
+  <rect x="10" y="58" width="130" height="24" rx="6" fill="rgba(255,110,80,0.06)"/>
+  <rect x="22" y="66" width="70" height="7" rx="3.5" fill="#8a7470"/>
+  <rect x="10" y="92" width="130" height="24" rx="6" fill="rgba(255,110,80,0.06)"/>
+  <rect x="22" y="100" width="84" height="7" rx="3.5" fill="#8a7470"/>
+  <!-- Asuka portrait -->
+  <g transform="translate(52 150) scale(1.9)">
+    <path d="M14 18 Q6 30 12 46 Q14 52 18 50 Q14 36 20 24 Z" fill="#e8542c"/>
+    <path d="M50 18 Q58 30 52 46 Q50 52 46 50 Q50 36 44 24 Z" fill="#e8542c"/>
+    <path d="M32 6 Q16 8 15 24 Q15 30 19 33 Q18 20 26 16 Q32 13 38 16 Q46 20 45 33 Q49 30 49 24 Q48 8 32 6 Z" fill="#f06a22"/>
+    <rect x="17" y="16" width="4" height="6" rx="1" fill="#f19e1f"/>
+    <rect x="43" y="16" width="4" height="6" rx="1" fill="#f19e1f"/>
+    <path d="M20 24 Q20 38 32 44 Q44 38 44 24 Q44 18 32 16 Q20 18 20 24 Z" fill="#ffe8dc"/>
+    <path d="M24 27 Q24 33 28 33 Q32 33 32 27 Q32 23 28 23 Q24 23 24 27 Z" fill="#3aa0ff"/>
+    <path d="M32 27 Q32 33 36 33 Q40 33 40 27 Q40 23 36 23 Q32 23 32 27 Z" fill="#3aa0ff"/>
+    <path d="M22 46 Q32 52 42 46 L42 58 Q32 64 22 58 Z" fill="#d8262e"/>
+  </g>
+  <text x="75" y="286" text-anchor="middle" font-family="Menlo, monospace" font-size="10" letter-spacing="2" fill="#d8262e">EVA-02</text>
+  <!-- chat -->
+  <rect x="170" y="26" width="450" height="44" rx="10" fill="rgba(216,38,46,0.16)"/>
+  <rect x="184" y="38" width="240" height="7" rx="3.5" fill="#f5ded9"/>
+  <rect x="184" y="52" width="180" height="7" rx="3.5" fill="#d6a89f"/>
+  <rect x="170" y="84" width="450" height="56" rx="10" fill="#191012" stroke="rgba(255,110,80,0.12)"/>
+  <rect x="184" y="96" width="300" height="7" rx="3.5" fill="#faf1ed"/>
+  <rect x="184" y="110" width="360" height="7" rx="3.5" fill="#aa928c"/>
+  <rect x="184" y="124" width="240" height="7" rx="3.5" fill="#aa928c"/>
+  <!-- composer -->
+  <rect x="170" y="196" width="450" height="60" rx="14" fill="#190f11" stroke="rgba(255,110,80,0.16)"/>
+  <rect x="186" y="212" width="300" height="8" rx="4" fill="#4a3634"/>
+  <rect x="556" y="206" width="48" height="24" rx="7" fill="#d8262e"/>
+  <path d="M574 212l8 6-8 6" fill="none" stroke="#fff8f6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- dock row 1: EVA status -->
+  <text x="180" y="278" font-family="Menlo, monospace" font-size="10" fill="#4ade80">◉ 内部電源 99.8%</text>
+  <text x="304" y="278" font-family="Menlo, monospace" font-size="10" fill="#8a7470">◆アンビリカル接続</text>
+  <text x="424" y="278" font-family="Menlo, monospace" font-size="10" letter-spacing="2" fill="#d8262e" font-weight="700">EVA-02</text>
+  <text x="482" y="278" font-family="Menlo, monospace" font-size="10" letter-spacing="3" fill="#f06a22">弐号機</text>
+  <rect x="524" y="270" width="6" height="4" rx="2" fill="rgba(216,38,46,0.18)"/>
+  <rect x="530" y="270" width="22" height="4" rx="2" fill="#f06a22"/>
+  <rect x="552" y="270" width="40" height="4" rx="2" fill="rgba(216,38,46,0.18)"/>
+  <text x="596" y="278" font-family="Menlo, monospace" font-size="10" fill="#f06a22">99.2%</text>
+  <rect x="486" y="284" width="64" height="13" rx="4" fill="none" stroke="rgba(240,106,34,0.5)"/>
+  <text x="490" y="294" font-family="Menlo, monospace" font-size="9" fill="#f5a03c">⬡ A.T. FIELD</text>
+  <!-- dock row 2: MAGI -->
+  <text x="180" y="316" font-family="Menlo, monospace" font-size="10" letter-spacing="2" fill="#f19e1f">MAGI // 決議</text>
+  <text x="290" y="316" font-family="Menlo, monospace" font-size="9.5" fill="#aa928c">MELCHIOR-1 科</text>
+  <rect x="380" y="307" width="6" height="6" rx="1" transform="rotate(45 383 310)" fill="#4ade80"/>
+  <text x="394" y="316" font-family="Menlo, monospace" font-size="9.5" fill="#aa928c">BALTHASAR-2 労</text>
+  <rect x="500" y="307" width="6" height="6" rx="1" transform="rotate(45 503 310)" fill="#4ade80"/>
+  <text x="514" y="316" font-family="Menlo, monospace" font-size="9.5" fill="#aa928c">CASPER-3 婦</text>
+  <rect x="592" y="307" width="6" height="6" rx="1" transform="rotate(45 595 310)" fill="#4ade80"/>
+  <text x="474" y="332" font-family="Menlo, monospace" font-size="10" fill="#4ade80">承認 · APPROVED</text>
+  <text x="14" y="343" font-family="Menlo, monospace" font-size="9" letter-spacing="2" fill="#f06a22" opacity="0.6">NERV // EVA-02 起動シーケンス</text>
+</svg>

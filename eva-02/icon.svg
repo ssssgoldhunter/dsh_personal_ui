@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <polygon points="18,2 32,10 32,26 18,34 4,26 4,10" fill="#120a0c"/>
+  <polygon points="18,2 32,10 32,26 18,34 4,26 4,10" fill="none" stroke="#f06a22" stroke-width="1.6"/>
+  <!-- twin tails -->
+  <path d="M11 13 Q7 20 10 28 Q11 31 13 30 Q11 22 14 15 Z" fill="#e8542c"/>
+  <path d="M25 13 Q29 20 26 28 Q25 31 23 30 Q25 22 22 15 Z" fill="#e8542c"/>
+  <!-- hair -->
+  <path d="M18 5 Q10 6.5 9.5 16 Q9.5 19.5 12 21.5 Q11.5 13.5 16 10.5 Q18 9 20 10.5 Q24.5 13.5 24 21.5 Q26.5 19.5 26.5 16 Q26 6.5 18 5 Z" fill="#f06a22"/>
+  <!-- face -->
+  <path d="M12 15 Q12 24 18 28.5 Q24 24 24 15 Q24 11 18 9.5 Q12 11 12 15 Z" fill="#ffe8dc"/>
+  <!-- eyes -->
+  <path d="M14.2 17 Q14.2 20.5 16.5 20.5 Q18.8 20.5 18.8 17 Q18.8 14.8 16.5 14.8 Q14.2 14.8 14.2 17 Z" fill="#3aa0ff"/>
+  <path d="M17.2 17 Q17.2 20.5 19.5 20.5 Q21.8 20.5 21.8 17 Q21.8 14.8 19.5 14.8 Q17.2 14.8 17.2 17 Z" fill="#3aa0ff"/>
+  <circle cx="16.8" cy="18" r="0.8" fill="#0d1b2a"/>
+  <circle cx="19.4" cy="18" r="0.8" fill="#0d1b2a"/>
+  <!-- A10 clips -->
+  <rect x="9.2" y="10.5" width="2.6" height="3.8" rx="0.6" fill="#f19e1f"/>
+  <rect x="24.2" y="10.5" width="2.6" height="3.8" rx="0.6" fill="#f19e1f"/>
+  <!-- plugsuit -->
+  <path d="M13.5 28.5 Q18 31.5 22.5 28.5 L22.5 32.5 Q18 35.5 13.5 32.5 Z" fill="#d8262e"/>
+  <path d="M16.5 29.5 L18 31.5 L19.5 29.5" stroke="#9ef26a" stroke-width="1" fill="none"/>
+</svg>
