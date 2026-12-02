@@ -20,26 +20,65 @@ window.__ModuleLoader__.load({
     const h = React.createElement;
 
 
-    /* ---------- Asuka artwork (original chibi, Unit-02 colors) ---------- */
-    const ASUKA_SVG = "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'>" +
-      "<path d='M14 18 Q6 30 12 46 Q14 52 18 50 Q14 36 20 24 Z' fill='#e8542c'/>" +
-      "<path d='M50 18 Q58 30 52 46 Q50 52 46 50 Q50 36 44 24 Z' fill='#e8542c'/>" +
-      "<path d='M32 6 Q16 8 15 24 Q15 30 19 33 Q18 20 26 16 Q32 13 38 16 Q46 20 45 33 Q49 30 49 24 Q48 8 32 6 Z' fill='#f06a22'/>" +
-      "<path d='M32 6 Q22 8 19 18 Q26 12 32 12 Q38 12 45 18 Q42 8 32 6 Z' fill='#f7a03c'/>" +
-      "<rect x='17' y='16' width='4' height='6' rx='1' fill='#f19e1f'/>" +
-      "<rect x='43' y='16' width='4' height='6' rx='1' fill='#f19e1f'/>" +
-      "<path d='M20 24 Q20 38 32 44 Q44 38 44 24 Q44 18 32 16 Q20 18 20 24 Z' fill='#ffe8dc'/>" +
-      "<path d='M24 27 Q24 33 28 33 Q32 33 32 27 Q32 23 28 23 Q24 23 24 27 Z' fill='#3aa0ff'/>" +
-      "<path d='M32 27 Q32 33 36 33 Q40 33 40 27 Q40 23 36 23 Q32 23 32 27 Z' fill='#3aa0ff'/>" +
-      "<path d='M24 25 L22 24 M40 25 L42 24' stroke='#1d2a3a' stroke-width='1.4' stroke-linecap='round'/>" +
-      "<circle cx='28.5' cy='28.5' r='1.2' fill='#0d1b2a'/>" +
-      "<circle cx='36.5' cy='28.5' r='1.2' fill='#0d1b2a'/>" +
-      "<path d='M24 22 Q28 20.5 31 21.5 M33 21.5 Q36 20.5 40 22' stroke='#b34a1e' stroke-width='1.2' fill='none' stroke-linecap='round'/>" +
-      "<path d='M30 37 Q32 38.5 34 37' stroke='#d96a5a' stroke-width='1.3' fill='none' stroke-linecap='round'/>" +
-      "<rect x='29.5' y='42' width='5' height='6' rx='2' fill='#ffd6c4'/>" +
-      "<path d='M22 46 Q32 52 42 46 L42 58 Q32 64 22 58 Z' fill='#d8262e'/>" +
-      "<path d='M29 48 L32 52 L35 48' stroke='#9ef26a' stroke-width='1.6' fill='none'/>" +
-      '</svg>';
+        /* ---------- Asuka artwork: 32x32 pixel Asuka (Unit-02 colors, crispEdges) ---------- */
+    const ASUKA_SVG = "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' shape-rendering='crispEdges'>" +
+      "<rect x='12' y='1' width='8' height='1' fill='#f8a03c'/><rect x='10' y='2' width='8' height='1' fill='#f8a03c'/><rect x='18' y='2' width='4' height='1' fill='#f06a22'/><rect x='5' y='3' width='3' height='1' fill='#f06a22'/>" +
+      "<rect x='8' y='3' width='7' height='1' fill='#f8a03c'/><rect x='15' y='3' width='12' height='1' fill='#f06a22'/><rect x='4' y='4' width='1' height='1' fill='#f8a03c'/><rect x='5' y='4' width='4' height='1' fill='#f06a22'/>" +
+      "<rect x='9' y='4' width='4' height='1' fill='#f8a03c'/><rect x='13' y='4' width='14' height='1' fill='#f06a22'/><rect x='27' y='4' width='1' height='1' fill='#f8a03c'/><rect x='4' y='5' width='1' height='1' fill='#f8a03c'/>" +
+      "<rect x='5' y='5' width='4' height='1' fill='#f06a22'/><rect x='9' y='5' width='2' height='1' fill='#f8a03c'/><rect x='11' y='5' width='16' height='1' fill='#f06a22'/><rect x='27' y='5' width='1' height='1' fill='#f8a03c'/>" +
+      "<rect x='3' y='6' width='1' height='1' fill='#f8a03c'/><rect x='4' y='6' width='24' height='1' fill='#f06a22'/><rect x='28' y='6' width='1' height='1' fill='#f8a03c'/><rect x='3' y='7' width='1' height='1' fill='#f8a03c'/>" +
+      "<rect x='4' y='7' width='2' height='1' fill='#f06a22'/><rect x='6' y='7' width='2' height='1' fill='#f5c33b'/><rect x='8' y='7' width='16' height='1' fill='#f06a22'/><rect x='24' y='7' width='2' height='1' fill='#f5c33b'/>" +
+      "<rect x='26' y='7' width='2' height='1' fill='#f06a22'/><rect x='28' y='7' width='1' height='1' fill='#f8a03c'/><rect x='3' y='8' width='1' height='1' fill='#f8a03c'/><rect x='4' y='8' width='2' height='1' fill='#f06a22'/>" +
+      "<rect x='6' y='8' width='2' height='1' fill='#f5c33b'/><rect x='8' y='8' width='16' height='1' fill='#f06a22'/><rect x='24' y='8' width='2' height='1' fill='#f5c33b'/><rect x='26' y='8' width='2' height='1' fill='#f06a22'/>" +
+      "<rect x='28' y='8' width='1' height='1' fill='#f8a03c'/><rect x='2' y='9' width='1' height='1' fill='#f8a03c'/><rect x='3' y='9' width='26' height='1' fill='#f06a22'/><rect x='29' y='9' width='1' height='1' fill='#f8a03c'/>" +
+      "<rect x='2' y='10' width='1' height='1' fill='#f8a03c'/><rect x='3' y='10' width='7' height='1' fill='#f06a22'/><rect x='10' y='10' width='2' height='1' fill='#ffdfc9'/><rect x='12' y='10' width='1' height='1' fill='#c6481a'/>" +
+      "<rect x='13' y='10' width='6' height='1' fill='#ffdfc9'/><rect x='19' y='10' width='1' height='1' fill='#c6481a'/><rect x='20' y='10' width='2' height='1' fill='#ffdfc9'/><rect x='22' y='10' width='7' height='1' fill='#f06a22'/>" +
+      "<rect x='29' y='10' width='1' height='1' fill='#f8a03c'/><rect x='2' y='11' width='1' height='1' fill='#f8a03c'/><rect x='3' y='11' width='5' height='1' fill='#f06a22'/><rect x='8' y='11' width='1' height='1' fill='#eeb28e'/>" +
+      "<rect x='9' y='11' width='14' height='1' fill='#ffdfc9'/><rect x='23' y='11' width='1' height='1' fill='#eeb28e'/><rect x='24' y='11' width='5' height='1' fill='#f06a22'/><rect x='29' y='11' width='1' height='1' fill='#f8a03c'/>" +
+      "<rect x='2' y='12' width='1' height='1' fill='#f8a03c'/><rect x='3' y='12' width='5' height='1' fill='#f06a22'/><rect x='8' y='12' width='1' height='1' fill='#eeb28e'/><rect x='9' y='12' width='1' height='1' fill='#ffdfc9'/>" +
+      "<rect x='10' y='12' width='4' height='1' fill='#a33d14'/><rect x='14' y='12' width='3' height='1' fill='#ffdfc9'/><rect x='17' y='12' width='5' height='1' fill='#a33d14'/><rect x='22' y='12' width='1' height='1' fill='#ffdfc9'/>" +
+      "<rect x='23' y='12' width='1' height='1' fill='#eeb28e'/><rect x='24' y='12' width='5' height='1' fill='#f06a22'/><rect x='29' y='12' width='1' height='1' fill='#f8a03c'/><rect x='2' y='13' width='1' height='1' fill='#f8a03c'/>" +
+      "<rect x='3' y='13' width='5' height='1' fill='#f06a22'/><rect x='8' y='13' width='1' height='1' fill='#eeb28e'/><rect x='9' y='13' width='1' height='1' fill='#ffdfc9'/><rect x='10' y='13' width='5' height='1' fill='#10233c'/>" +
+      "<rect x='15' y='13' width='2' height='1' fill='#ffdfc9'/><rect x='17' y='13' width='5' height='1' fill='#10233c'/><rect x='22' y='13' width='1' height='1' fill='#ffdfc9'/><rect x='23' y='13' width='1' height='1' fill='#eeb28e'/>" +
+      "<rect x='24' y='13' width='5' height='1' fill='#f06a22'/><rect x='29' y='13' width='1' height='1' fill='#f8a03c'/><rect x='2' y='14' width='1' height='1' fill='#f8a03c'/><rect x='3' y='14' width='5' height='1' fill='#f06a22'/>" +
+      "<rect x='8' y='14' width='1' height='1' fill='#eeb28e'/><rect x='9' y='14' width='1' height='1' fill='#ffdfc9'/><rect x='10' y='14' width='1' height='1' fill='#10233c'/><rect x='11' y='14' width='1' height='1' fill='#e8f4ff'/>" +
+      "<rect x='12' y='14' width='2' height='1' fill='#2f8fff'/><rect x='14' y='14' width='1' height='1' fill='#10233c'/><rect x='15' y='14' width='2' height='1' fill='#ffdfc9'/><rect x='17' y='14' width='1' height='1' fill='#10233c'/>" +
+      "<rect x='18' y='14' width='1' height='1' fill='#e8f4ff'/><rect x='19' y='14' width='2' height='1' fill='#2f8fff'/><rect x='21' y='14' width='1' height='1' fill='#10233c'/><rect x='22' y='14' width='1' height='1' fill='#ffdfc9'/>" +
+      "<rect x='23' y='14' width='1' height='1' fill='#eeb28e'/><rect x='24' y='14' width='5' height='1' fill='#f06a22'/><rect x='29' y='14' width='1' height='1' fill='#f8a03c'/><rect x='2' y='15' width='1' height='1' fill='#f8a03c'/>" +
+      "<rect x='3' y='15' width='5' height='1' fill='#f06a22'/><rect x='8' y='15' width='1' height='1' fill='#eeb28e'/><rect x='9' y='15' width='1' height='1' fill='#ffdfc9'/><rect x='10' y='15' width='1' height='1' fill='#10233c'/>" +
+      "<rect x='11' y='15' width='1' height='1' fill='#2f8fff'/><rect x='12' y='15' width='1' height='1' fill='#1656c9'/><rect x='13' y='15' width='1' height='1' fill='#2f8fff'/><rect x='14' y='15' width='1' height='1' fill='#10233c'/>" +
+      "<rect x='15' y='15' width='2' height='1' fill='#ffdfc9'/><rect x='17' y='15' width='1' height='1' fill='#10233c'/><rect x='18' y='15' width='1' height='1' fill='#2f8fff'/><rect x='19' y='15' width='1' height='1' fill='#1656c9'/>" +
+      "<rect x='20' y='15' width='1' height='1' fill='#2f8fff'/><rect x='21' y='15' width='1' height='1' fill='#10233c'/><rect x='22' y='15' width='1' height='1' fill='#ffdfc9'/><rect x='23' y='15' width='1' height='1' fill='#eeb28e'/>" +
+      "<rect x='24' y='15' width='5' height='1' fill='#f06a22'/><rect x='29' y='15' width='1' height='1' fill='#f8a03c'/><rect x='2' y='16' width='1' height='1' fill='#f8a03c'/><rect x='3' y='16' width='6' height='1' fill='#f06a22'/>" +
+      "<rect x='9' y='16' width='1' height='1' fill='#eeb28e'/><rect x='11' y='16' width='3' height='1' fill='#10233c'/><rect x='15' y='16' width='2' height='1' fill='#ffdfc9'/><rect x='18' y='16' width='3' height='1' fill='#10233c'/>" +
+      "<rect x='22' y='16' width='1' height='1' fill='#eeb28e'/><rect x='23' y='16' width='6' height='1' fill='#f06a22'/><rect x='29' y='16' width='1' height='1' fill='#f8a03c'/><rect x='2' y='17' width='1' height='1' fill='#f8a03c'/>" +
+      "<rect x='3' y='17' width='6' height='1' fill='#f06a22'/><rect x='9' y='17' width='1' height='1' fill='#eeb28e'/><rect x='10' y='17' width='12' height='1' fill='#ffdfc9'/><rect x='22' y='17' width='1' height='1' fill='#eeb28e'/>" +
+      "<rect x='23' y='17' width='6' height='1' fill='#f06a22'/><rect x='29' y='17' width='1' height='1' fill='#f8a03c'/><rect x='2' y='18' width='1' height='1' fill='#f8a03c'/><rect x='3' y='18' width='6' height='1' fill='#f06a22'/>" +
+      "<rect x='9' y='18' width='1' height='1' fill='#c6481a'/><rect x='10' y='18' width='1' height='1' fill='#eeb28e'/><rect x='11' y='18' width='4' height='1' fill='#ffdfc9'/><rect x='15' y='18' width='2' height='1' fill='#eeb28e'/>" +
+      "<rect x='17' y='18' width='4' height='1' fill='#ffdfc9'/><rect x='21' y='18' width='1' height='1' fill='#eeb28e'/><rect x='22' y='18' width='7' height='1' fill='#f06a22'/><rect x='29' y='18' width='1' height='1' fill='#f8a03c'/>" +
+      "<rect x='2' y='19' width='1' height='1' fill='#f8a03c'/><rect x='3' y='19' width='5' height='1' fill='#f06a22'/><rect x='8' y='19' width='1' height='1' fill='#c6481a'/><rect x='10' y='19' width='1' height='1' fill='#eeb28e'/>" +
+      "<rect x='11' y='19' width='3' height='1' fill='#ffdfc9'/><rect x='14' y='19' width='1' height='1' fill='#d4604a'/><rect x='15' y='19' width='2' height='1' fill='#ffdfc9'/><rect x='17' y='19' width='1' height='1' fill='#d4604a'/>" +
+      "<rect x='18' y='19' width='3' height='1' fill='#ffdfc9'/><rect x='21' y='19' width='1' height='1' fill='#eeb28e'/><rect x='23' y='19' width='6' height='1' fill='#f06a22'/><rect x='29' y='19' width='1' height='1' fill='#f8a03c'/>" +
+      "<rect x='2' y='20' width='1' height='1' fill='#f8a03c'/><rect x='3' y='20' width='5' height='1' fill='#f06a22'/><rect x='8' y='20' width='1' height='1' fill='#c6481a'/><rect x='11' y='20' width='1' height='1' fill='#eeb28e'/>" +
+      "<rect x='12' y='20' width='3' height='1' fill='#ffdfc9'/><rect x='15' y='20' width='2' height='1' fill='#d4604a'/><rect x='17' y='20' width='3' height='1' fill='#ffdfc9'/><rect x='20' y='20' width='1' height='1' fill='#eeb28e'/>" +
+      "<rect x='23' y='20' width='6' height='1' fill='#f06a22'/><rect x='29' y='20' width='1' height='1' fill='#f8a03c'/><rect x='2' y='21' width='6' height='1' fill='#f06a22'/><rect x='8' y='21' width='1' height='1' fill='#c6481a'/>" +
+      "<rect x='12' y='21' width='1' height='1' fill='#eeb28e'/><rect x='13' y='21' width='6' height='1' fill='#e8a680'/><rect x='19' y='21' width='1' height='1' fill='#eeb28e'/><rect x='23' y='21' width='6' height='1' fill='#f06a22'/>" +
+      "<rect x='29' y='21' width='1' height='1' fill='#c6481a'/><rect x='2' y='22' width='6' height='1' fill='#f06a22'/><rect x='8' y='22' width='1' height='1' fill='#c6481a'/><rect x='10' y='22' width='12' height='1' fill='#8c121e'/>" +
+      "<rect x='23' y='22' width='6' height='1' fill='#f06a22'/><rect x='29' y='22' width='1' height='1' fill='#c6481a'/><rect x='3' y='23' width='4' height='1' fill='#f06a22'/><rect x='7' y='23' width='2' height='1' fill='#c6481a'/>" +
+      "<rect x='9' y='23' width='1' height='1' fill='#f06a22'/><rect x='10' y='23' width='12' height='1' fill='#8c121e'/><rect x='22' y='23' width='1' height='1' fill='#f06a22'/><rect x='23' y='23' width='1' height='1' fill='#c6481a'/>" +
+      "<rect x='24' y='23' width='4' height='1' fill='#f06a22'/><rect x='28' y='23' width='1' height='1' fill='#c6481a'/><rect x='3' y='24' width='5' height='1' fill='#c6481a'/><rect x='8' y='24' width='2' height='1' fill='#f06a22'/>" +
+      "<rect x='10' y='24' width='5' height='1' fill='#d8262e'/><rect x='15' y='24' width='2' height='1' fill='#9ef26a'/><rect x='17' y='24' width='5' height='1' fill='#d8262e'/><rect x='22' y='24' width='2' height='1' fill='#f06a22'/>" +
+      "<rect x='24' y='24' width='5' height='1' fill='#c6481a'/><rect x='3' y='25' width='4' height='1' fill='#c6481a'/><rect x='7' y='25' width='3' height='1' fill='#f06a22'/><rect x='10' y='25' width='4' height='1' fill='#d8262e'/>" +
+      "<rect x='14' y='25' width='1' height='1' fill='#9ef26a'/><rect x='15' y='25' width='2' height='1' fill='#d8262e'/><rect x='17' y='25' width='1' height='1' fill='#9ef26a'/><rect x='18' y='25' width='4' height='1' fill='#d8262e'/>" +
+      "<rect x='22' y='25' width='3' height='1' fill='#f06a22'/><rect x='25' y='25' width='4' height='1' fill='#c6481a'/><rect x='4' y='26' width='2' height='1' fill='#c6481a'/><rect x='6' y='26' width='4' height='1' fill='#f06a22'/>" +
+      "<rect x='10' y='26' width='3' height='1' fill='#d8262e'/><rect x='13' y='26' width='1' height='1' fill='#9ef26a'/><rect x='14' y='26' width='4' height='1' fill='#d8262e'/><rect x='18' y='26' width='1' height='1' fill='#9ef26a'/>" +
+      "<rect x='19' y='26' width='3' height='1' fill='#d8262e'/><rect x='22' y='26' width='4' height='1' fill='#f06a22'/><rect x='26' y='26' width='2' height='1' fill='#c6481a'/><rect x='4' y='27' width='1' height='1' fill='#c6481a'/>" +
+      "<rect x='5' y='27' width='2' height='1' fill='#8c121e'/><rect x='7' y='27' width='6' height='1' fill='#d8262e'/><rect x='13' y='27' width='1' height='1' fill='#9ef26a'/><rect x='14' y='27' width='4' height='1' fill='#d8262e'/>" +
+      "<rect x='18' y='27' width='1' height='1' fill='#9ef26a'/><rect x='19' y='27' width='7' height='1' fill='#d8262e'/><rect x='26' y='27' width='1' height='1' fill='#8c121e'/><rect x='27' y='27' width='1' height='1' fill='#c6481a'/>" +
+      "<rect x='5' y='28' width='2' height='1' fill='#8c121e'/><rect x='7' y='28' width='5' height='1' fill='#d8262e'/><rect x='12' y='28' width='1' height='1' fill='#5cc236'/><rect x='13' y='28' width='6' height='1' fill='#9ef26a'/>" +
+      "<rect x='19' y='28' width='1' height='1' fill='#5cc236'/><rect x='20' y='28' width='6' height='1' fill='#d8262e'/><rect x='26' y='28' width='1' height='1' fill='#8c121e'/><rect x='4' y='29' width='2' height='1' fill='#8c121e'/>" +
+      "<rect x='6' y='29' width='21' height='1' fill='#d8262e'/><rect x='27' y='29' width='1' height='1' fill='#8c121e'/><rect x='4' y='30' width='2' height='1' fill='#8c121e'/><rect x='6' y='30' width='21' height='1' fill='#d8262e'/>" +
+      "<rect x='27' y='30' width='1' height='1' fill='#8c121e'/><rect x='4' y='31' width='2' height='1' fill='#8c121e'/><rect x='6' y='31' width='21' height='1' fill='#d8262e'/><rect x='27' y='31' width='1' height='1' fill='#8c121e'/>" + '</svg>';
 
     const HELMET_SVG_URI = "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M6 46 Q4 22 20 11 Q32 3 44 11 Q60 22 58 46 L48 46 Q50 28 40 21 Q32 16 24 21 Q14 28 16 46 Z'/%3E%3Cpath d='M30 2 L38 6 L34 12 L28 9 Z'/%3E%3Crect x='16' y='26' width='12' height='5' rx='2.5'/%3E%3Crect x='36' y='26' width='12' height='5' rx='2.5'/%3E%3C/svg%3E\")";
 
@@ -2839,7 +2878,7 @@ html.eva02-reduced .eva02-banner { animation: none; opacity: 1; transform: none;
 
     /** Asuka brand mark injected into conversation.hero.brand.mark. */
     function AsukaMark(props) {
-      const size = (props && props.size) || 34;
+      const size = (props && props.size) || 48;
       return h('div', {
         className: props && props.className,
         style: { display: 'block', width: size, height: size },
